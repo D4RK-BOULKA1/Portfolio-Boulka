@@ -77,7 +77,7 @@ Message :
 
 ${message}`;
 
-    let url = "https://wa.me/222384322866?text=" + encodeURIComponent(texte);
+    let url = "https://wa.me/22384322866?text=" + encodeURIComponent(texte);
 
     window.open(url, "_blank");
 
